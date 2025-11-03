@@ -1,0 +1,8 @@
+# PyTorch model files
+*.pt
+
+# Python cache
+__pycache__/
+
+# Generated images
+*.png
